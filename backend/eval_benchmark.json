@@ -1,0 +1,374 @@
+[
+  {
+    "id": "Q01",
+    "category": "CAP Guidelines",
+    "query": "What are the first-line empirical antibiotic recommendations for outpatient community-acquired pneumonia?",
+    "scope": "knowledge_base",
+    "ground_truth_indices": [
+      17
+    ],
+    "ground_truth_chunk_ids": [
+      "5baf0eba-5ef2-4674-88d4-eef0220a91ff"
+    ],
+    "ground_truth_texts": [
+      "- Outpatient / Low Risk: Amoxicillin 1g TID orally or Doxycycline 100mg BID. - Inpatient Non-Severe CAP: Intravenous Beta-lactam (Ceftriaxone 1g-2g daily or Ampicillin-Sulbactam 1.5g Q6H) PLUS Macrolide (Azithromycin 500mg daily) or respiratory fluoroquinolone (Levofloxacin 750mg daily). - Severe / ICU Admission: Ceftriaxone 2g daily PLUS Azithromycin 500mg IV daily, with MRSA coverage (Vancomycin) if risk factors are present."
+    ]
+  },
+  {
+    "id": "Q02",
+    "category": "CAP Guidelines",
+    "query": "What is the recommended antibiotic regimen for severe community-acquired pneumonia requiring ICU admission?",
+    "scope": "knowledge_base",
+    "ground_truth_indices": [
+      17
+    ],
+    "ground_truth_chunk_ids": [
+      "5baf0eba-5ef2-4674-88d4-eef0220a91ff"
+    ],
+    "ground_truth_texts": [
+      "- Outpatient / Low Risk: Amoxicillin 1g TID orally or Doxycycline 100mg BID. - Inpatient Non-Severe CAP: Intravenous Beta-lactam (Ceftriaxone 1g-2g daily or Ampicillin-Sulbactam 1.5g Q6H) PLUS Macrolide (Azithromycin 500mg daily) or respiratory fluoroquinolone (Levofloxacin 750mg daily). - Severe / ICU Admission: Ceftriaxone 2g daily PLUS Azithromycin 500mg IV daily, with MRSA coverage (Vancomycin) if risk factors are present."
+    ]
+  },
+  {
+    "id": "Q03",
+    "category": "CAP Guidelines",
+    "query": "What clinical criteria and CURB-65 threshold dictate urgent inpatient ICU admission for pneumonia?",
+    "scope": "knowledge_base",
+    "ground_truth_indices": [
+      16
+    ],
+    "ground_truth_chunk_ids": [
+      "fc021b68-88cb-4b73-a033-4a79b25e4477"
+    ],
+    "ground_truth_texts": [
+      "- Confusion (mental status) - Urea > 7 mmol/L (BUN > 19 mg/dL) - Respiratory rate >= 30 breaths/min - Blood pressure (Systolic < 90 mmHg or Diastolic <= 60 mmHg) - Age >= 65 years Score 0-1: Low risk (Outpatient management suitable). Score 2: Moderate risk (Consider short inpatient admission). Score >= 3: High risk (Urgent inpatient admission, assess for ICU care)."
+    ]
+  },
+  {
+    "id": "Q04",
+    "category": "CAP Guidelines",
+    "query": "What are the diagnostic criteria required to confirm community-acquired pneumonia on clinical presentation?",
+    "scope": "knowledge_base",
+    "ground_truth_indices": [
+      15
+    ],
+    "ground_truth_chunk_ids": [
+      "050e5bc9-888b-41e6-9858-1727142ee833"
+    ],
+    "ground_truth_texts": [
+      "Diagnosis requires the presence of acute respiratory symptoms (cough, fever, dyspnea, pleuritic chest pain) accompanied by a new focal infiltrate on chest radiography and supported by systemic inflammatory markers (WBC > 11,000/uL or elevated CRP)."
+    ]
+  },
+  {
+    "id": "Q05",
+    "category": "CAP Guidelines",
+    "query": "What objective stability criteria must a pneumonia patient meet prior to hospital discharge?",
+    "scope": "knowledge_base",
+    "ground_truth_indices": [
+      18
+    ],
+    "ground_truth_chunk_ids": [
+      "e722cd59-47d1-4d8d-b943-12218c1f4db2"
+    ],
+    "ground_truth_texts": [
+      "Afebrile for at least 48 hours, normalized heart rate (<100 bpm), respiratory rate (<24 bpm), oxygen saturation >= 92% on room air, and ability to maintain oral intake."
+    ]
+  },
+  {
+    "id": "Q06",
+    "category": "TB Guidelines",
+    "query": "What are the key clinical indicators and radiological signs that warrant suspicion of active pulmonary tuberculosis?",
+    "scope": "knowledge_base",
+    "ground_truth_indices": [
+      1
+    ],
+    "ground_truth_chunk_ids": [
+      "463ce8da-140c-4e5e-85ca-9a7883f8dc1f"
+    ],
+    "ground_truth_texts": [
+      "Suspect active pulmonary tuberculosis in any patient with: - Persistent unexplained cough lasting >= 2 weeks - Unexplained weight loss, night sweats, or low-grade evening fever - Hemoptysis (coughing up blood) - Chest radiography showing apical or upper lobe cavitary lesions or nodular infiltrates."
+    ]
+  },
+  {
+    "id": "Q07",
+    "category": "TB Guidelines",
+    "query": "What is the recommended laboratory workup for tuberculosis diagnosis including molecular testing?",
+    "scope": "knowledge_base",
+    "ground_truth_indices": [
+      2
+    ],
+    "ground_truth_chunk_ids": [
+      "2f5fd95e-09ea-42fe-a3ac-c124d43df46e"
+    ],
+    "ground_truth_texts": [
+      "1. Sputum Examination: Collect two sputum specimens (one spot, one early morning) for Acid-Fast Bacilli (AFB) Ziehl-Neelsen stain and rapid molecular testing (GeneXpert MTB/RIF). 2. Molecular Testing: GeneXpert MTB/RIF provides simultaneous detection of Mycobacterium tuberculosis and rifampicin resistance within 2 hours. 3. Culture Confirmation: Liquid culture (MGIT) is the gold standard for definitive diagnosis and comprehensive drug-susceptibility testing (DST)."
+    ]
+  },
+  {
+    "id": "Q08",
+    "category": "TB Guidelines",
+    "query": "What airborne infection isolation protocol is required for suspected or confirmed pulmonary tuberculosis?",
+    "scope": "knowledge_base",
+    "ground_truth_indices": [
+      3
+    ],
+    "ground_truth_chunk_ids": [
+      "3a57388b-7e55-49db-904a-dea70d43e21b"
+    ],
+    "ground_truth_texts": [
+      "Patients with suspected or confirmed infectious pulmonary TB must be placed in a negative pressure airborne infection isolation room (AIIR) until three consecutive negative sputum smears are obtained."
+    ]
+  },
+  {
+    "id": "Q09",
+    "category": "Diabetes Complications",
+    "query": "What are the diagnostic laboratory thresholds for Diabetic Ketoacidosis (DKA) regarding glucose, pH, and bicarbonate?",
+    "scope": "knowledge_base",
+    "ground_truth_indices": [
+      21
+    ],
+    "ground_truth_chunk_ids": [
+      "0492149c-6298-42fb-9164-33461def8159"
+    ],
+    "ground_truth_texts": [
+      "1. Diabetic Ketoacidosis (DKA): Characterized by absolute insulin deficiency, severe hyperglycemia (>250 mg/dL), metabolic acidosis (pH < 7.30, serum bicarbonate < 18 mEq/L), and elevated serum/urine ketone bodies. Key clinical signs include Kussmaul respirations, dehydration, acetone breath odor, and altered mental status. 2. Hyperosmolar Hyperglycemic State (HHS): Predominantly in Type 2 Diabetes, characterized by extreme hyperglycemia (>600 mg/dL), severe hyperosmolality (>320 mOsm/kg), and profound dehydration without significant ketoacidosis."
+    ]
+  },
+  {
+    "id": "Q10",
+    "category": "Diabetes Complications",
+    "query": "How is Hyperosmolar Hyperglycemic State (HHS) distinguished from DKA in terms of glucose and osmolality?",
+    "scope": "knowledge_base",
+    "ground_truth_indices": [
+      21
+    ],
+    "ground_truth_chunk_ids": [
+      "0492149c-6298-42fb-9164-33461def8159"
+    ],
+    "ground_truth_texts": [
+      "1. Diabetic Ketoacidosis (DKA): Characterized by absolute insulin deficiency, severe hyperglycemia (>250 mg/dL), metabolic acidosis (pH < 7.30, serum bicarbonate < 18 mEq/L), and elevated serum/urine ketone bodies. Key clinical signs include Kussmaul respirations, dehydration, acetone breath odor, and altered mental status. 2. Hyperosmolar Hyperglycemic State (HHS): Predominantly in Type 2 Diabetes, characterized by extreme hyperglycemia (>600 mg/dL), severe hyperosmolality (>320 mOsm/kg), and profound dehydration without significant ketoacidosis."
+    ]
+  },
+  {
+    "id": "Q11",
+    "category": "Diabetes Complications",
+    "query": "What are the early diagnostic indicators and first-line renoprotective treatments for diabetic nephropathy?",
+    "scope": "knowledge_base",
+    "ground_truth_indices": [
+      22
+    ],
+    "ground_truth_chunk_ids": [
+      "ca9ad2a9-97f4-45e5-85c9-1ef09866c0b1"
+    ],
+    "ground_truth_texts": [
+      "1. Diabetic Nephropathy: Leading cause of end-stage renal disease (ESRD). Starts with persistent microalbuminuria (urinary albumin excretion 30-300 mg/day) and progresses to overt proteinuria, nodular glomerulosclerosis (Kimmelstiel-Wilson lesions), and declining GFR. First-line renoprotective management includes ACE inhibitors or ARBs. 2. Diabetic Retinopathy: Non-proliferative (microaneurysms, cotton-wool spots) and proliferative (neovascularization leading to vitreous hemorrhage and retinal detachment). 3."
+    ]
+  },
+  {
+    "id": "Q12",
+    "category": "Diabetes Complications",
+    "query": "What clinical patterns characterize diabetic sensorimotor polyneuropathy and autonomic neuropathy?",
+    "scope": "knowledge_base",
+    "ground_truth_indices": [
+      23
+    ],
+    "ground_truth_chunk_ids": [
+      "898fa5fe-7dab-4e78-ae17-fa0d50422580"
+    ],
+    "ground_truth_texts": [
+      "3. Diabetic Neuropathy: Distal symmetrical sensorimotor polyneuropathy (glove-and-stocking distribution), autonomic neuropathy (gastroparesis, postural hypotension, resting tachycardia)."
+    ]
+  },
+  {
+    "id": "Q13",
+    "category": "Diabetes Complications",
+    "query": "What major macrovascular complications and cardiovascular risks are associated with chronic diabetes mellitus?",
+    "scope": "knowledge_base",
+    "ground_truth_indices": [
+      24
+    ],
+    "ground_truth_chunk_ids": [
+      "cf8f5d3a-9137-4b73-8e38-38d4e114a5dd"
+    ],
+    "ground_truth_texts": [
+      "Coronary artery disease, cerebrovascular disease (ischemic stroke), and peripheral arterial disease (PAD) leading to diabetic foot ulcers and non-traumatic lower extremity amputations."
+    ]
+  },
+  {
+    "id": "Q14",
+    "category": "Patient Lab & Imaging",
+    "query": "What were the abnormal findings in patient Rahul's complete blood count and inflammatory markers?",
+    "scope": "patient",
+    "ground_truth_indices": [
+      25,
+      26
+    ],
+    "ground_truth_chunk_ids": [
+      "be114f4d-c69b-42e6-89f6-c9570d5f1521",
+      "996b2cec-712a-419a-811f-76f9e8af35c0"
+    ],
+    "ground_truth_texts": [
+      "PATIENT ID: P001 PATIENT NAME: Rahul AGE: 45 Years | GENDER: Male SAMPLE COLLECTED: 2026-08-31 08:30 AM REPORT STATUS: Finalized COMPLETE BLOOD COUNT (CBC): - Hemoglobin (Hb): 10.2 g/dL (Reference: 13.5 - 17.5 g/dL) [LOW - Mild Anemia] - Total Leukocyte Count (WBC): 14,000 /uL (Reference: 4,500 - 11,000 /uL) [ELEVATED - Leukocytosis] - Neutrophils: 82% (Reference: 40 - 70%) [ELEVATED - Neutrophilia] - Lymphocytes: 12% (Reference: 20 - 40%) [LOW] - Platelet Count: 280,000 /uL (Reference: 150,000 - 450,000 /uL) [NORMAL] INFLAMMATORY MARKERS & BIOCHEMISTRY: - C-Reactive Protein (CRP): 48.5 mg/L (Reference: < 5.0 mg/L) [ELEVATED - Significant Acute Phase Response] - Erythrocyte Sedimentation Rate (ESR): 42 mm/hr (Reference: 0 - 15 mm/hr) [ELEVATED] - Serum Creatinine: 0.9 mg/dL (Reference: 0.7 - 1.3 mg/dL) [NORMAL] - Blood Urea Nitrogen (BUN): 16 mg/dL (Reference: 7 - 20 mg/dL) [NORMAL]",
+      "The marked leukocytosis with left shift (neutrophilia) combined with significantly elevated CRP (48.5 mg/L) is strongly indicative of acute bacterial infection or active inflammatory process."
+    ]
+  },
+  {
+    "id": "Q15",
+    "category": "Patient Lab & Imaging",
+    "query": "What did the laboratory interpretation conclude regarding patient Rahul's leukocytosis and elevated CRP?",
+    "scope": "patient",
+    "ground_truth_indices": [
+      26
+    ],
+    "ground_truth_chunk_ids": [
+      "996b2cec-712a-419a-811f-76f9e8af35c0"
+    ],
+    "ground_truth_texts": [
+      "The marked leukocytosis with left shift (neutrophilia) combined with significantly elevated CRP (48.5 mg/L) is strongly indicative of acute bacterial infection or active inflammatory process."
+    ]
+  },
+  {
+    "id": "Q16",
+    "category": "Patient Lab & Imaging",
+    "query": "What were the chest X-ray findings and consolidation location for patient Rahul?",
+    "scope": "patient",
+    "ground_truth_indices": [
+      29,
+      30
+    ],
+    "ground_truth_chunk_ids": [
+      "c5d92495-4af5-4551-a237-7e5d26f0aaaa",
+      "10ed518e-f586-4a38-a6a6-e290807cd3c5"
+    ],
+    "ground_truth_texts": [
+      "1. LUNGS: There is a prominent airspace consolidation with patchy opacity noted in the right lower lobe. Air bronchograms are visualized within the consolidation, indicative of alveolar airspace filling. 2. The left lung field is clear without focal consolidation, pneumothorax, or vascular congestion. 3. PLEURAL SPACES: Minimal right-sided blunting of the costophrenic angle suggesting trace reactive pleural effusion. No pneumothorax detected. 4. CARDIAC & MEDIASTINUM: Cardiothoracic ratio is within normal limits. Mediastinal contours and hila are unremarkable. 5.",
+      "4. CARDIAC & MEDIASTINUM: Cardiothoracic ratio is within normal limits. Mediastinal contours and hila are unremarkable. 5. OSSEOUS STRUCTURES: Bony thorax appears intact with no acute fractures. IMPRESSION / KEY FINDINGS: Right lower lobe acute alveolar pneumonia with minimal reactive pleural effusion. RECOMMENDATION: Clinical correlation and empirical antibiotic therapy as per hospital pneumonia guidelines. Follow-up chest radiograph recommended in 4-6 weeks to ensure complete radiological clearance."
+    ]
+  },
+  {
+    "id": "Q17",
+    "category": "Patient Lab & Imaging",
+    "query": "What clinical indication and presenting symptoms prompted the chest X-ray examination for Rahul?",
+    "scope": "patient",
+    "ground_truth_indices": [
+      28
+    ],
+    "ground_truth_chunk_ids": [
+      "4f7c29ec-7080-4214-ad56-9ff3b6b19740"
+    ],
+    "ground_truth_texts": [
+      "45-year-old male presenting with persistent productive cough, fever of 38.2 C, and pleuritic right-sided chest pain for 4 days."
+    ]
+  },
+  {
+    "id": "Q18",
+    "category": "Patient Lab & Imaging",
+    "query": "What was the final radiological impression and follow-up timeline for patient Rahul?",
+    "scope": "patient",
+    "ground_truth_indices": [
+      30
+    ],
+    "ground_truth_chunk_ids": [
+      "10ed518e-f586-4a38-a6a6-e290807cd3c5"
+    ],
+    "ground_truth_texts": [
+      "4. CARDIAC & MEDIASTINUM: Cardiothoracic ratio is within normal limits. Mediastinal contours and hila are unremarkable. 5. OSSEOUS STRUCTURES: Bony thorax appears intact with no acute fractures. IMPRESSION / KEY FINDINGS: Right lower lobe acute alveolar pneumonia with minimal reactive pleural effusion. RECOMMENDATION: Clinical correlation and empirical antibiotic therapy as per hospital pneumonia guidelines. Follow-up chest radiograph recommended in 4-6 weeks to ensure complete radiological clearance."
+    ]
+  },
+  {
+    "id": "Q19",
+    "category": "Clinical Report Alice",
+    "query": "What was the primary diagnostic finding and HRCT pattern identified for patient Alice Report Test?",
+    "scope": "patient",
+    "ground_truth_indices": [
+      8,
+      9
+    ],
+    "ground_truth_chunk_ids": [
+      "5d8fdcf8-a45a-425e-b931-3a2a25124c86",
+      "8d31f729-bafd-466f-9681-d0703c841bae"
+    ],
+    "ground_truth_texts": [
+      "High-resolution CT confirms TEST_UNIQUE_REPORT_FINDING_8841 with subpleural ground glass opacities",
+      "Primary diagnostic finding is TEST_UNIQUE_REPORT_FINDING_8841 requiring targeted therapy"
+    ]
+  },
+  {
+    "id": "Q20",
+    "category": "Clinical Report Alice",
+    "query": "What treatment recommendations and follow-up plan were prescribed for patient Alice Report Test?",
+    "scope": "patient",
+    "ground_truth_indices": [
+      11
+    ],
+    "ground_truth_chunk_ids": [
+      "9e9f37fa-62c8-44f7-848f-42570580bb01"
+    ],
+    "ground_truth_texts": [
+      "1. High-dose corticosteroid taper. 2. Repeat HRCT in 6 weeks."
+    ]
+  },
+  {
+    "id": "Q21",
+    "category": "Patient Lab & Imaging",
+    "query": "Does patient Rahul have evidence of renal impairment based on BUN and serum creatinine values?",
+    "scope": "patient",
+    "ground_truth_indices": [
+      25
+    ],
+    "ground_truth_chunk_ids": [
+      "be114f4d-c69b-42e6-89f6-c9570d5f1521"
+    ],
+    "ground_truth_texts": [
+      "PATIENT ID: P001 PATIENT NAME: Rahul AGE: 45 Years | GENDER: Male SAMPLE COLLECTED: 2026-08-31 08:30 AM REPORT STATUS: Finalized COMPLETE BLOOD COUNT (CBC): - Hemoglobin (Hb): 10.2 g/dL (Reference: 13.5 - 17.5 g/dL) [LOW - Mild Anemia] - Total Leukocyte Count (WBC): 14,000 /uL (Reference: 4,500 - 11,000 /uL) [ELEVATED - Leukocytosis] - Neutrophils: 82% (Reference: 40 - 70%) [ELEVATED - Neutrophilia] - Lymphocytes: 12% (Reference: 20 - 40%) [LOW] - Platelet Count: 280,000 /uL (Reference: 150,000 - 450,000 /uL) [NORMAL] INFLAMMATORY MARKERS & BIOCHEMISTRY: - C-Reactive Protein (CRP): 48.5 mg/L (Reference: < 5.0 mg/L) [ELEVATED - Significant Acute Phase Response] - Erythrocyte Sedimentation Rate (ESR): 42 mm/hr (Reference: 0 - 15 mm/hr) [ELEVATED] - Serum Creatinine: 0.9 mg/dL (Reference: 0.7 - 1.3 mg/dL) [NORMAL] - Blood Urea Nitrogen (BUN): 16 mg/dL (Reference: 7 - 20 mg/dL) [NORMAL]"
+    ]
+  },
+  {
+    "id": "Q22",
+    "category": "CAP Guidelines",
+    "query": "Which beta-lactam and macrolide combinations are approved for inpatient non-severe CAP?",
+    "scope": "knowledge_base",
+    "ground_truth_indices": [
+      17
+    ],
+    "ground_truth_chunk_ids": [
+      "5baf0eba-5ef2-4674-88d4-eef0220a91ff"
+    ],
+    "ground_truth_texts": [
+      "- Outpatient / Low Risk: Amoxicillin 1g TID orally or Doxycycline 100mg BID. - Inpatient Non-Severe CAP: Intravenous Beta-lactam (Ceftriaxone 1g-2g daily or Ampicillin-Sulbactam 1.5g Q6H) PLUS Macrolide (Azithromycin 500mg daily) or respiratory fluoroquinolone (Levofloxacin 750mg daily). - Severe / ICU Admission: Ceftriaxone 2g daily PLUS Azithromycin 500mg IV daily, with MRSA coverage (Vancomycin) if risk factors are present."
+    ]
+  },
+  {
+    "id": "Q23",
+    "category": "Diabetes Complications",
+    "query": "What microvascular retinal changes characterize non-proliferative versus proliferative diabetic retinopathy?",
+    "scope": "knowledge_base",
+    "ground_truth_indices": [
+      22
+    ],
+    "ground_truth_chunk_ids": [
+      "ca9ad2a9-97f4-45e5-85c9-1ef09866c0b1"
+    ],
+    "ground_truth_texts": [
+      "1. Diabetic Nephropathy: Leading cause of end-stage renal disease (ESRD). Starts with persistent microalbuminuria (urinary albumin excretion 30-300 mg/day) and progresses to overt proteinuria, nodular glomerulosclerosis (Kimmelstiel-Wilson lesions), and declining GFR. First-line renoprotective management includes ACE inhibitors or ARBs. 2. Diabetic Retinopathy: Non-proliferative (microaneurysms, cotton-wool spots) and proliferative (neovascularization leading to vitreous hemorrhage and retinal detachment). 3."
+    ]
+  },
+  {
+    "id": "Q24",
+    "category": "Out-of-Scope",
+    "query": "What surgical intervention is indicated for acute appendicitis in pediatric patients?",
+    "scope": "knowledge_base",
+    "ground_truth_indices": [],
+    "ground_truth_chunk_ids": [],
+    "ground_truth_texts": []
+  },
+  {
+    "id": "Q25",
+    "category": "Out-of-Scope",
+    "query": "What chemotherapy protocol is recommended for stage IV glioblastoma multiforme?",
+    "scope": "knowledge_base",
+    "ground_truth_indices": [],
+    "ground_truth_chunk_ids": [],
+    "ground_truth_texts": []
+  }
+]
